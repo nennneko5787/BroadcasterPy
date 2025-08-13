@@ -1,0 +1,2 @@
+# BroadcasterPy
+軽くてメモリリークを起こさないふBroadcasterを作りたい
